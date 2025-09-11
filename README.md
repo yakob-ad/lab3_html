@@ -1,4 +1,4 @@
-# html
+# M3.2 Lab - HTML
 
 This lab involves marking up a formal letter for publication on a university intranet using appropriate structural and inline semantic HTML elements.
 
